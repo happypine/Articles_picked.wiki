@@ -1,3 +1,4 @@
+***
 **kill -l**
 * 시스널의 종류를 확인합니다. 
  1) HUP   14) ALRM     27) MSG       40) bad trap  53) bad trap
@@ -13,12 +14,13 @@
 11) SEGV  24) XCPU     37) bad trap  50) bad trap  63) SAK
 12) SYS   25) XFSZ     38) bad trap  51) bad trap
 13) PIPE  26) bad trap 39) bad trap  52) bad trap
-
+***
 **procsig <ProcessID>**
 * Proces* sID에 설정되어 있는 Signal 리스트를 확인합니다.
-
+***
 **procwdx <ProcessID>**
 * 현재 프로세스의 working directory 위치를 확인합니다.
-
+***
 **procstack <ProcessID>**
 * 현재 프로세스의 current stack 정보를 확인합니다.
+***
